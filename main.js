@@ -1,5 +1,7 @@
-// nodelist
+// nodelist 
 const cards = document.querySelectorAll('.card');
+
+console.log(cards);
 
 cards.forEach(card => {
     const originalText = card.innerHTML;
@@ -8,11 +10,9 @@ cards.forEach(card => {
         card.classList.toggle('active');
 
         if(card.innerHTML === originalText){
-            card.innerHTML = 'halo';
+            card.innerHTML = 'clicked!';
         } else {
             card.innerHTML = originalText;
         }
     });
-});
-
-console.log(cards)
+}); 

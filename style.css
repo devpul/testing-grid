@@ -14,7 +14,7 @@ body{
 
 #container{
     display: grid;
-    grid-template-columns: 150px auto auto;
+    grid-template-columns: repeat(2, 100px);
     grid-template-rows: auto 55rem auto;
     height: 100vh;
 }
@@ -31,8 +31,6 @@ header{
 aside{
     background-color: palegoldenrod;
     grid-row: 2;
-
-   
 }
 
 main{
@@ -61,6 +59,10 @@ header ul{
     gap:1rem;
 }
 
+header .hamburger-menu{
+    display: none;
+}
+
 aside ul{
     display: flex;
     flex-direction: column;
@@ -73,6 +75,7 @@ aside ul{
 main .card{
     padding:2rem;
     background-color: aquamarine;
+    cursor: pointer;
 }
 
 @media only screen and (max-width: 600px){
@@ -84,7 +87,12 @@ main .card{
         grid-column: 1/4;
         grid-template-columns: repeat(2, 1fr);
     }
+
+    header ul{
+        display: none;
+    }
+
+    header .hamburger-menu{
+        display: block;
+    }
 }
-
-
-

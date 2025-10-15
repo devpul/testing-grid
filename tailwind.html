@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        .card.active{
+            background-color: rgb(31, 223, 31);
+        }
+    </style>
+</head>
+<body>
+    <div id="container" class="h-screen grid grid-cols-[20%_70%] grid-rows-[auto_90%_auto]">
+        <!-- header -->
+        <header class="col-start-1 col-end-4 bg-red-500 flex justify-between">
+            <h3>⚽</h3>
+            <ul class="flex">
+                <li>header</li>
+                <li>header</li>
+                <li>header</li>
+                <li>header</li>
+                <li>header</li>
+            </ul>
+            <div class="hamburger-menu hidden xl:block">
+                <p class="text-4xl">🔗</p>
+            </div>
+        </header>
+
+        <!-- sidebar -->
+        <aside class="row-start-2 bg-cyan-500 hidden lg:block">
+            <ul>
+                <li>sidebar</li>
+                <li>sidebar</li>
+                <li>sidebar</li>
+                <li>sidebar</li>
+                <li>sidebar</li>
+            </ul>
+        </aside>
+
+        <!-- content -->
+        <main class="lg:row-start-2 bg-blue-500 lg:col-start-2 lg:col-end-4 
+        grid grid-cols-2 lg:grid-cols-3 p-5 gap-4 col-start-1 col-end-4">
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+            <div class="card p-4 bg-yellow-200">content</div>
+        </main>
+
+        <!-- footer -->
+        <footer class="bg-gray-500 row-start-3 col-start-1 col-end-4">
+            FOOTER
+        </footer>
+    </div>
+    
+
+    <script src="tailwind-js.js"></script>
+</body>
+</html>
